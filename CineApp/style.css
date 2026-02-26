@@ -1,0 +1,20 @@
+.destaque-img { 
+    width: 100%; 
+    border-radius: 12px; 
+    object-fit: cover; 
+    height: 200px; 
+}
+    
+.lista-img { width: 100%; 
+    border-radius: 8px; 
+    object-fit: cover; 
+    height: 180px; 
+}
+
+.titulo-filme { font-size: 14px; 
+    font-weight: bold; 
+    margin-top: 4px; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
